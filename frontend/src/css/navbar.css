@@ -1,0 +1,134 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 18px clamp(16px, 3vw, 32px);
+  background: var(--surface);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(14px);
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: clamp(1.2rem, 4vw, 1.55rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 2vw, 14px);
+  flex-wrap: wrap;
+  justify-content: center;
+  flex: 1;
+}
+
+.navbar-links a,
+.navbar-links button {
+  color: var(--text);
+  padding: clamp(10px, 2vw, 12px) clamp(10px, 2vw, 14px);
+  border-radius: 14px;
+  font-size: clamp(0.85rem, 2vw, 1rem);
+  transition: background 0.25s ease, transform 0.25s ease, color 0.25s ease;
+  white-space: nowrap;
+}
+
+.navbar-links a:hover,
+.navbar-links button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+.navbar-links .active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+}
+
+.nav-button {
+  background: rgba(255, 255, 255, 0.08);
+  color: inherit;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+@media (max-width: 1024px) {
+  .navbar-links {
+    gap: 10px;
+  }
+
+  .navbar-links a,
+  .navbar-links button {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px clamp(12px, 2vw, 20px);
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .navbar-links {
+    gap: 8px;
+  }
+
+  .navbar-links a,
+  .navbar-links button {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .nav-avatar {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 12px;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .navbar-links {
+    gap: 6px;
+  }
+
+  .navbar-links a,
+  .navbar-links button {
+    padding: 6px 8px;
+    font-size: 0.75rem;
+  }
+
+  .nav-avatar {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+.nav-avatar-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.nav-avatar {
+  width: 38px;
+  height: 38px;
+  object-fit: cover;
+  border-radius: 999px;
+}

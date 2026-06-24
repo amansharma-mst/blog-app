@@ -1,0 +1,101 @@
+.hero-section,
+.dashboard-header,
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: clamp(16px, 3vw, 20px);
+  margin-bottom: clamp(20px, 3vw, 32px);
+  padding: clamp(20px, 4vw, 28px);
+  border-radius: clamp(16px, 2vw, 24px);
+  background: var(--surface);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.hero-section h1,
+.dashboard-header h2,
+.admin-header h2 {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+.hero-section p,
+.dashboard-header p,
+.admin-header p {
+  margin-top: clamp(8px, 2vw, 12px);
+  max-width: 590px;
+  color: var(--muted);
+  font-size: clamp(0.85rem, 2vw, 1rem);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(10px, 2vw, 14px);
+}
+
+.search-section {
+  margin-bottom: clamp(20px, 3vw, 24px);
+}
+
+.search-section input {
+  width: 100%;
+  max-width: 680px;
+  padding: clamp(12px, 2vw, 16px) clamp(14px, 2vw, 18px);
+  border-radius: clamp(14px, 2vw, 16px);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+.grid-section,
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(16px, 3vw, 22px);
+}
+
+.admin-card {
+  padding: clamp(18px, 3vw, 22px);
+  background: var(--surface);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: clamp(16px, 2vw, 20px);
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(12px, 2vw, 18px);
+}
+
+.admin-note {
+  margin-top: clamp(18px, 3vw, 24px);
+  padding: clamp(16px, 3vw, 20px);
+  background: var(--surface-soft);
+  border-radius: clamp(14px, 2vw, 18px);
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+}
+
+@media (max-width: 768px) {
+  .dashboard-header,
+  .admin-header {
+    flex-direction: column;
+  }
+
+  .grid-section,
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section,
+  .dashboard-header,
+  .admin-header {
+    padding: 16px;
+  }
+
+  .search-section input {
+    max-width: 100%;
+  }
+}
